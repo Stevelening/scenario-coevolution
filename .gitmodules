@@ -1,0 +1,6 @@
+[submodule "designmultiverse1"]
+	path = designmultiverse1
+	url = ./designmultiverse1.git
+[submodule "designmultiverse2"]
+	path = designmultiverse2
+	url = ./designmultiverse2.git
